@@ -1,0 +1,10 @@
+{
+  "name": "dj-mixdown",
+  "version": "2.0.0",
+  "description": "Full DJ-set pipeline: sort a pile of unsorted tracks into coherent sets by real audio compatibility (never by artist or source folder), sequence them for a multi-wave tension/release arc, tag/document/cover each set, then render a folder into one continuous, beatmatched, EQ-mixed audio file.",
+  "author": {
+    "name": "shanren"
+  },
+  "keywords": ["dj", "audio", "mixing", "music", "rekordbox", "crossfade", "clustering", "sorting", "cover-art"],
+  "license": "MIT"
+}
